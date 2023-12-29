@@ -27,7 +27,7 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
 
 **Note: Partially compatible models require an SPEN Pro to use the Air Actions.*
 
-## Download Links :
+# Download Links :
 
  - **Windows App:** SPEN-To-PC-Server-v1.0.msi
  - **Android App:** SPEN-To-PC-v1.0.apk
@@ -43,7 +43,7 @@ Before proceeding make sure both devices are connected to the same network. You 
  6. If the status changed to Connected, you are ready to use Air Actions. *(Press the SPen button once or twice to confirm the connection)*  
 
 
-## What’s Next:
+# What’s Next:
 - Support for Air gestures *(Swipe Up/Down/Left/Right and Turn clockwise or anti-clockwise)*
 - Ability to Map keyboard shortcuts for Air Actions
 
@@ -67,7 +67,7 @@ If not, then click New Rule from the panel on the right side > Select Port optio
 If you change the network connection after opening the Windows app, please close the app re re-open it to work properly.
 
 
-## GitHub Repos :
+# GitHub Repos :
 
  - **Windows App:** [SPEN-To-PC-WindowsApp](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp)
  - **Android App:** [SPEN-To-PC-AndroidApp](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp)
