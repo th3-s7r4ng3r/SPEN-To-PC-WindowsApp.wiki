@@ -29,8 +29,8 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
 
 # Download Links :
 
- - **Windows App:** SPEN-To-PC-Server-v1.0.msi
- - **Android App:** SPEN-To-PC-v1.0.apk
+ - **Windows App:** [SPEN-To-PC-Server-v1.0.msi](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp/releases/download/Releases/SPEN-To-PC-Server-v1.0.msi)
+ - **Android App:** [SPEN-To-PC-v1.0.apk](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases/download/Releases/SPEN-To-PC-v1.0.apk)
 
 # How To:
 Before proceeding make sure both devices are connected to the same network. You also can use the same Galaxy device capable of Air Action to Hotspot/USB Tethered to connect device to the Windows PC*
