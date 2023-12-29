@@ -32,7 +32,7 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
  - **Windows App:** SPEN-To-PC-Server-v1.0.msi
  - **Android App:** SPEN-To-PC-v1.0.apk
 
-## How To:
+# How To:
 Before proceeding make sure both devices are connected to the same network. You also can use the same Galaxy device capable of Air Action to Hotspot/USB Tethered to connect device to the Windows PC*
 
  1. Install the `.msi` file in your Windows device *(You may prompt to install .Net Desktop Runtime 8.0.0 and it’s already bundled with the setup, no need to download)*
@@ -47,7 +47,7 @@ Before proceeding make sure both devices are connected to the same network. You 
 - Support for Air gestures *(Swipe Up/Down/Left/Right and Turn clockwise or anti-clockwise)*
 - Ability to Map keyboard shortcuts for Air Actions
 
-## FAQ
+# FAQ
 - **My Files app not allowed to install unknown apps.**
 
 This is common when installing from an APK file. Within the prompt, click Settings > Search for My Files > Enable it. Then press Install.
@@ -73,7 +73,7 @@ If you change the network connection after opening the Windows app, please close
  - **Android App:** [SPEN-To-PC-AndroidApp](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp)
 
 
-## Support
+# Support
 SPEN To PC is a free and open-source passion project developed by me, and your support would be greatly appreciated if this tool helps you in any way. If you're inclined to contribute, and only if you can afford to, consider making a donation to [Buy Me a Coffee](https://www.buymeacoffee.com/th3.s7r4ng3r). 
 
 But even if that's not an option, you can still help by giving this project a star on GitHub, telling your friends about it, or dropping me a quick message on how SPEN To PC has been useful to you. Your feedback and support, in any form, are always appreciated!
