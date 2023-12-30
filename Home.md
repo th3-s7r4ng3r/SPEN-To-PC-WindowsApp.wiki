@@ -58,7 +58,7 @@ Since I haven’t registered as a Google Play Store developer yet, the Google Pl
 
 - **It says Connecting… in the mobile app but doesn’t connect to the PC.**
 
-First, make sure both devices are on the same network and the Windows device has only one active network connection. If that is not possible, consider using your mobile hotspot or USB tethering to connect to your PC, then re-launch the Windows app and try again connecting.
+First, make sure both devices are on the same network and the Windows device has only one active network connection (Please turn off VPN connections, if you have any enabled). If that is not possible, consider using your mobile hotspot or USB tethering to connect to your PC, then re-launch the Windows app and try again connecting.
 After confirming the devices are in the same network, and the problem persists. Open Windows Defender Firewall (in the Control Panel) and go to Advanced Settings> Inbound Rules. Check whether there’s an inbound rule is present with the name “SPEN To PC”. 
 If not, then click New Rule from the panel on the right side > Select Port option > Next > Select `TCP` and enter `51515` in Specific Local ports > Next > select Allow the connection option > Next > Next > Give it a name `SPEN To PC` > Finish. Now re-launch the Windows application and try to connect again. 
 
