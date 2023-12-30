@@ -33,7 +33,7 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
  - **Android App:** [SPEN-To-PC-v1.0.apk](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases/download/Releases/SPEN-To-PC-v1.0.apk)
 
 # How To:
-Before proceeding make sure both devices are connected to the same network. You also can use the same Galaxy device capable of Air Action to Hotspot/USB Tethered to connect device to the Windows PC*
+Before proceeding make sure both devices are connected to the same network. You also can use the same Galaxy device capable of Air Action to Hotspot/USB Tethered to connect device to the Windows PC. Also make sure that the Windows device has only one active network connection* 
 
  1. Install the `.msi` file in your Windows device *(You may prompt to install .Net Desktop Runtime 8.0.0 and it’s already bundled with the setup, no need to download)*
  2. Install the `.apk` file on your Galaxy device. *(Installation may get blocked by Google Play Protect, since I’m not a registered Google Play Store developer yet. Press “More details > Install anyway” to continue) (If it prompts that the My Files app is not allowed to install unknown apps, see FAQ section)*
@@ -58,7 +58,7 @@ Since I haven’t registered as a Google Play Store developer yet, the Google Pl
 
 - **It says Connecting… in the mobile app but doesn’t connect to the PC.**
 
-First, make sure both devices are on the same network. If that is not possible, consider using your mobile hotspot or USB tethering to connect to your PC, then re-launch the Windows app and try again connecting.
+First, make sure both devices are on the same network and the Windows device has only one active network connection. If that is not possible, consider using your mobile hotspot or USB tethering to connect to your PC, then re-launch the Windows app and try again connecting.
 After confirming the devices are in the same network, and the problem persists. Open Windows Defender Firewall (in the Control Panel) and go to Advanced Settings> Inbound Rules. Check whether there’s an inbound rule is present with the name “SPEN To PC”. 
 If not, then click New Rule from the panel on the right side > Select Port option > Next > Select `TCP` and enter `51515` in Specific Local ports > Next > select Allow the connection option > Next > Next > Give it a name `SPEN To PC` > Finish. Now re-launch the Windows application and try to connect again. 
 
