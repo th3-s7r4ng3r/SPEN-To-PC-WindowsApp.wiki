@@ -1,8 +1,8 @@
 # SPEN To PC: Air Actions for your Windows device
 
-SPEN To PC is a free and open-source application designed to seamlessly integrate Samsung S Pen’s Air Actions with Windows devices. This allows Galaxy users to control their computer remotely using Bluetooth-enabled SPen gestures and actions. With features such as customizable key mapping, users can use Air Actions in any situation. Doing a presentation and don’t have a remote, or needing to scroll through a PDF, not a problem SPEN To PC has you covered. 
+SPEN To PC is a free and open-source application designed to seamlessly integrate Samsung S Pen’s Air Actions with Windows devices. This allows Galaxy users to control their computer remotely using Bluetooth-enabled SPen gestures and actions. With features such as customizable key mapping, users can use Air Actions in any situation. Doing a presentation and don’t have a remote, or needing to scroll through a PDF, not a problem S PEN To PC has you covered. 
 
-Currently, the app supports only the action performed by clicking the SPen button, and other gestures will be added to the app soon. Totaling eight actions and gestures can be mapped to perform tasks remotely on your Windows device.
+Now, the app supports all the air action performed by the SPen, this includes swiping up/down/left/right and rotating clockwise/counter-clockwise. Totaling eight actions and gestures can be mapped to perform tasks remotely on your Windows device.
 
 
 ## Supported Models:
@@ -28,9 +28,10 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
 **Note: Partially compatible models require an SPEN Pro to use the Air Actions.*
 
 # Download Links :
+**Note: Clicking on the following links will directly download the .msi and .apk files from the releases. If you prefer downloading them through the release pages, click on the release link of each*
 
- - **Windows App:** [SPEN-To-PC-Server-v1.0.msi](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp/releases/download/Releases/SPEN-To-PC-Server-v1.0.msi)
- - **Android App:** [SPEN-To-PC-v1.0.apk](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases/download/Releases/SPEN-To-PC-v1.0.apk)
+ - **Windows App:** [SPEN-To-PC-Server-v1.1.msi](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp/releases/download/v1.1/SPEN-To-PC-Server-v1.1.msi) | [releases](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp/releases)
+ - **Android App:** [SPEN-To-PC-v1.1.apk](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases/download/v1.1/SPEN-To-PC-v1.1.apk) | [releases](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases)
 
 # How To:
 Before proceeding make sure both devices are connected to the same network. Make sure that the Windows device has only one active network connection. *You also can use the same Galaxy device capable of Air Action to Hotspot/USB Tethered to connect device to the Windows PC.* 
@@ -40,11 +41,10 @@ Before proceeding make sure both devices are connected to the same network. Make
  3. After installing the mobile app, head towards Settings > Advanced Features > S Pen > Air Actions and turn on it. Then scroll down, Click on the SPEN To PC icon, and enable it.
  4. Next, open the SPEN To PC application on the Windows device. *(Make sure it’s connected to the same network as the Galaxy device)*
  5. Open the SPEN To PC app on the Galaxy device. Enter the IP address shown in the Windows device within the Mobile app, and press Connect.
- 6. If the status changed to Connected, you are ready to use Air Actions. *(Press the SPen button once or twice to confirm the connection)*  
+ 6. If the status changed to Connected, you are ready to use Air Actions. *(Try to perform an action to confirm the connection. It will show on the Windows app)*  
 
 
 # What’s Next:
-- Support for Air gestures *(Swipe Up/Down/Left/Right and Turn clockwise or anti-clockwise)*
 - Ability to Map keyboard shortcuts for Air Actions
 
 # FAQ
@@ -58,7 +58,7 @@ Since I haven’t registered as a Google Play Store developer yet, the Google Pl
 
 - **It says Connecting… in the mobile app but doesn’t connect to the PC.**
 
-First, make sure both devices are on the same network and the Windows device has only one active network connection (Please turn off VPN connections, if you have any enabled). If that is not possible, consider using your mobile hotspot or USB tethering to connect to your PC, then re-launch the Windows app and try again connecting.
+First, make sure both devices are on the same network and the Windows device has only one active network connection (Please turn off VPN connections, if you have any enabled). If the problem is still there, consider using your mobile hotspot or USB tethering to connect to your PC, then re-launch the Windows app and try again connecting.
 After confirming the devices are in the same network, and the problem persists. Open Windows Defender Firewall (in the Control Panel) and go to Advanced Settings> Inbound Rules. Check whether there’s an inbound rule is present with the name “SPEN To PC”. 
 If not, then click New Rule from the panel on the right side > Select Port option > Next > Select `TCP` and enter `51515` in Specific Local ports > Next > select Allow the connection option > Next > Next > Give it a name `SPEN To PC` > Finish. Now re-launch the Windows application and try to connect again. 
 
@@ -71,7 +71,7 @@ If you change the network connection after opening the Windows app, please close
 
  - **Windows App:** [SPEN-To-PC-WindowsApp](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp)
  - **Android App:** [SPEN-To-PC-AndroidApp](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp)
-
+ - **Backend Server:** [SPEN-To-PC-Backend](https://github.com/th3-s7r4ng3r/SPEN-To-PC-Backend)
 
 # Support
 SPEN To PC is a free and open-source passion project developed by me, and your support would be greatly appreciated if this tool helps you in any way. If you're inclined to contribute, and only if you can afford to, consider making a donation to [Buy Me a Coffee](https://www.buymeacoffee.com/th3.s7r4ng3r). 
