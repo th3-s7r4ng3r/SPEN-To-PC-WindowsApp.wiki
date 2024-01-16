@@ -27,6 +27,10 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
 
 **Note: Partially compatible models require an SPEN Pro to use the Air Actions.*
 
+# What’s New:
+- All Air Action gestures are now supported!
+- Check and indicate if there's any updates available for apps
+
 # Download Links :
 **Note: Clicking on the following links will directly download the .msi and .apk files from the releases. If you prefer downloading them through the release pages, click on the release link of each*
 
