@@ -4,6 +4,7 @@ SPEN To PC is a free and open-source application designed to seamlessly integrat
 
 Now, the app supports all the air action performed by the SPen, this includes swiping up/down/left/right and rotating clockwise/counter-clockwise. Totaling eight actions and gestures can be mapped to perform tasks remotely on your Windows device.
 
+![SPEN To PC Preview](https://imgur.com/a/8d0Ti5r)
 
 ## Supported Models:
 The Following Samsung Galaxy models are supported by the SPEN To PC app as they are the only ones compatible with S Pen Air Actions. 
