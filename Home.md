@@ -13,7 +13,7 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
 **Fully Compatible**
 
  - Note9, Note10 Series, Note20 Series
- - S22 Ultra, S23 Ultra
+ - S22 Ultra, S23 Ultra, S24 Ultra
  - Tab S6, Tab S7 Series, Tab S8 Series, Tab S9 Series
 
 **Partially compatible**
@@ -29,6 +29,7 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
 **Note: Partially compatible models require an SPEN Pro to use the Air Actions.*
 
 # What’s New:
+- Added support for S24 Ultra devices
 - All Air Action gestures are now supported!
 - Check and indicate if there's any updates available for apps
 
@@ -36,7 +37,7 @@ The Following Samsung Galaxy models are supported by the SPEN To PC app as they 
 **Note: Clicking on the following links will directly download the .msi and .apk files from the releases. If you prefer downloading them through the release pages, click on the release link of each*
 
  - **Windows App:** [SPEN-To-PC-Server-v1.1.msi](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp/releases/download/v1.1/SPEN-To-PC-Server-v1.1.msi) | [releases](https://github.com/th3-s7r4ng3r/SPEN-To-PC-WindowsApp/releases)
- - **Android App:** [SPEN-To-PC-v1.1.apk](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases/download/v1.1/SPEN-To-PC-v1.1.apk) | [releases](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases)
+ - **Android App:** [SPEN-To-PC-v1.1a.apk](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases/download/v1.1a/SPEN-To-PC-v1.1a.apk) | [releases](https://github.com/th3-s7r4ng3r/SPEN-To-PC-AndroidApp/releases)
 
 # How To:
 Before proceeding make sure both devices are connected to the same network. Make sure that the Windows device has only one active network connection. *You also can use the same Galaxy device capable of Air Action to Hotspot/USB Tethered to connect device to the Windows PC.* 
